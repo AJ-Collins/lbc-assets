@@ -1,0 +1,24 @@
+{
+  "name": "Lumina",
+  "symbol": "LBC",
+  "description": "Lumina is the native utility and governance token of the LBC Protocol — a blockchain-native infrastructure layer powering decentralized mobility, digital commerce, and transparent impact systems. Built in Canada. Scaling Globally.",
+  "image": "https://raw.githubusercontent.com/AJ-Collins/lbc-logo/main/logo.png",
+  "external_url": "https://lbc.network",
+  "attributes": [
+    { "trait_type": "Network",   "value": "Solana" },
+    { "trait_type": "Standard",  "value": "SPL Token" },
+    { "trait_type": "Type",      "value": "Utility + Governance" },
+    { "trait_type": "Decimals",  "value": "9" },
+    { "trait_type": "Supply",    "value": "1,000,000,000" },
+    { "trait_type": "Origin",    "value": "Canada" }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/AJ-Collins/lbc-logo/main/logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "fungible"
+  }
+}
